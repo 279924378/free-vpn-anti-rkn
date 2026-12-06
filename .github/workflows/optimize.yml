@@ -1,0 +1,40 @@
+name: Optimize nodes
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: optimize-nodes
+  cancel-in-progress: false
+
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install requests pyyaml
+      - name: Run optimizer
+        run: python optimizer.py
+      - name: Commit updated subscription
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/clash.yaml
+          if git diff --cached --quiet; then
+            echo "docs/clash.yaml unchanged; nothing to commit."
+          else
+            git commit -m "chore: update optimized subscription [skip ci]"
+            git push
+          fi
