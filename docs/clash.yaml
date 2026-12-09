@@ -7,53 +7,11 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: anti-rkn-optimizer-v1.0
-generated-at: '2026-12-08T19:02:05.859657+00:00'
+generated-at: '2026-12-09T11:56:05.515890+00:00'
 proxies:
-- name: ❓Other_40|603KB/s|A004-260618
-  type: ss
-  server: 79.110.54.250
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: ❓Other_7|76KB/s|A004-260618
-  type: ss
-  server: 107.151.182.197
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇺🇸[openproxylist.com] ss-US-6
-  type: ss
-  server: 23.150.152.38
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸US_15|332KB/s|A004-260618
-  type: ss
-  server: 173.244.56.9
-  port: 443
-  cipher: aes-128-gcm
-  password: shadowsocks
-  udp: true
-- name: 🇺🇸US_30|208KB/s|A004-260618
-  type: ss
-  server: 107.155.57.11
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇺🇸[openproxylist.com] ss-US-21
-  type: ss
-  server: 137.184.89.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸[openproxylist.com] vmess-US-11
+- name: 🇺🇸US_84|725KB/s|B007-260618
   type: vmess
-  server: 169.197.142.68
+  server: 38.128.66.241
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -61,26 +19,39 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+  client-fingerprint: chrome
   network: tcp
-- name: '[🇺🇸] [vm-no-ra] [261109-020331.105]'
-  type: vmess
-  server: 84.17.41.2
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: none
-  udp: true
-  network: tcp
-- name: 🇺🇸[openproxylist.com] ss-US-13
+- name: 🇺🇸[openproxylist.com] ss-US-23
   type: ss
-  server: 38.143.66.146
+  server: 38.128.66.32
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[OpenRay] 🇺🇸US-2743'
+- name: 🇺🇸[openproxylist.com] ss-US-18
   type: ss
-  server: 185.215.132.9
+  server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸[openproxylist.com] ss-US-4
+  type: ss
+  server: 38.64.138.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸[openproxylist.com] ss-US-27
+  type: ss
+  server: 38.22.17.214
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: ❓Other_90|265KB/s|M003-260806
+  type: ss
+  server: 67.220.73.178
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -92,9 +63,9 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '@vpnserverrr⭐'
+- name: 🇺🇸[openproxylist.com] ss-US-28
   type: ss
-  server: 185.215.132.18
+  server: 38.22.17.129
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -106,9 +77,23 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇸[openproxylist.com] ss-US-20
+- name: '@vpnserverrr⭐'
   type: ss
-  server: 38.121.43.18
+  server: 185.215.132.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: '[OpenRay] 🇺🇸US-2743'
+  type: ss
+  server: 185.215.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸[openproxylist.com] ss-US
+  type: ss
+  server: 167.88.63.39
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -120,70 +105,130 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: '[OpenRay] 🇿🇦ZA-11'
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦CA_8|214KB/s|A004-260618
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: tcp
+- name: '[] 🇺🇸 US'
+  type: ss
+  server: 15.204.246.108
+  port: 8881
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: 🇺🇸[openproxylist.com] ss-US-25
+  type: ss
+  server: 172.111.36.123
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US   SHADOWSOCKS-TCP-NTLS - DIGITALOCEAN-ASN  138.197.89.234
+  type: ss
+  server: 138.197.89.234
+  port: 28960
+  cipher: chacha20-ietf-poly1305
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  udp: true
+- name: 🇺🇸[openproxylist.com] ss-US-20
+  type: ss
+  server: 38.121.43.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🌟 @MTproxy22_v2ray
+  type: ss
+  server: 167.88.63.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - ❓Other_40|603KB/s|A004-260618
-  - ❓Other_7|76KB/s|A004-260618
-  - 🇺🇸[openproxylist.com] ss-US-6
-  - 🇺🇸US_15|332KB/s|A004-260618
-  - 🇺🇸US_30|208KB/s|A004-260618
-  - 🇺🇸[openproxylist.com] ss-US-21
-  - 🇺🇸[openproxylist.com] vmess-US-11
-  - '[🇺🇸] [vm-no-ra] [261109-020331.105]'
-  - 🇺🇸[openproxylist.com] ss-US-13
-  - '[OpenRay] 🇺🇸US-2743'
+  - 🇺🇸US_84|725KB/s|B007-260618
+  - 🇺🇸[openproxylist.com] ss-US-23
+  - 🇺🇸[openproxylist.com] ss-US-18
+  - 🇺🇸[openproxylist.com] ss-US-4
+  - 🇺🇸[openproxylist.com] ss-US-27
+  - ❓Other_90|265KB/s|M003-260806
   - 🇺🇸[openproxylist.com] ss-US-15
-  - '@vpnserverrr⭐'
+  - 🇺🇸[openproxylist.com] ss-US-28
   - 🇺🇸[openproxylist.com] ss-US-16
-  - 🇺🇸[openproxylist.com] ss-US-20
+  - '@vpnserverrr⭐'
+  - '[OpenRay] 🇺🇸US-2743'
+  - 🇺🇸[openproxylist.com] ss-US
   - 🇺🇸[openproxylist.com] ss-US-12
+  - '[OpenRay] 🇿🇦ZA-11'
+  - 🇨🇦CA_8|214KB/s|A004-260618
+  - '[] 🇺🇸 US'
+  - 🇺🇸[openproxylist.com] ss-US-25
+  - US   SHADOWSOCKS-TCP-NTLS - DIGITALOCEAN-ASN  138.197.89.234
+  - 🇺🇸[openproxylist.com] ss-US-20
+  - 🌟 @MTproxy22_v2ray
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: HK-POOL
   type: url-test
   proxies:
-  - ❓Other_40|603KB/s|A004-260618
-  - ❓Other_7|76KB/s|A004-260618
-  - 🇺🇸[openproxylist.com] ss-US-6
-  - 🇺🇸US_15|332KB/s|A004-260618
-  - 🇺🇸US_30|208KB/s|A004-260618
+  - 🇺🇸US_84|725KB/s|B007-260618
+  - 🇺🇸[openproxylist.com] ss-US-23
+  - 🇺🇸[openproxylist.com] ss-US-18
+  - 🇺🇸[openproxylist.com] ss-US-4
+  - 🇺🇸[openproxylist.com] ss-US-27
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: JP-POOL
   type: url-test
   proxies:
-  - ❓Other_40|603KB/s|A004-260618
-  - ❓Other_7|76KB/s|A004-260618
-  - 🇺🇸[openproxylist.com] ss-US-6
-  - 🇺🇸US_15|332KB/s|A004-260618
-  - 🇺🇸US_30|208KB/s|A004-260618
+  - 🇺🇸US_84|725KB/s|B007-260618
+  - 🇺🇸[openproxylist.com] ss-US-23
+  - 🇺🇸[openproxylist.com] ss-US-18
+  - 🇺🇸[openproxylist.com] ss-US-4
+  - 🇺🇸[openproxylist.com] ss-US-27
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: US-POOL
   type: url-test
   proxies:
-  - 🇺🇸[openproxylist.com] ss-US-6
-  - 🇺🇸US_15|332KB/s|A004-260618
-  - 🇺🇸US_30|208KB/s|A004-260618
-  - 🇺🇸[openproxylist.com] ss-US-21
-  - 🇺🇸[openproxylist.com] vmess-US-11
-  - '[🇺🇸] [vm-no-ra] [261109-020331.105]'
-  - 🇺🇸[openproxylist.com] ss-US-13
-  - '[OpenRay] 🇺🇸US-2743'
+  - 🇺🇸US_84|725KB/s|B007-260618
+  - 🇺🇸[openproxylist.com] ss-US-23
+  - 🇺🇸[openproxylist.com] ss-US-18
+  - 🇺🇸[openproxylist.com] ss-US-4
+  - 🇺🇸[openproxylist.com] ss-US-27
   - 🇺🇸[openproxylist.com] ss-US-15
+  - 🇺🇸[openproxylist.com] ss-US-28
   - 🇺🇸[openproxylist.com] ss-US-16
-  - 🇺🇸[openproxylist.com] ss-US-20
+  - '[OpenRay] 🇺🇸US-2743'
+  - 🇺🇸[openproxylist.com] ss-US
   - 🇺🇸[openproxylist.com] ss-US-12
+  - '[] 🇺🇸 US'
+  - 🇺🇸[openproxylist.com] ss-US-25
+  - US   SHADOWSOCKS-TCP-NTLS - DIGITALOCEAN-ASN  138.197.89.234
+  - 🇺🇸[openproxylist.com] ss-US-20
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: AI-POOL
   type: url-test
   proxies:
-  - ❓Other_40|603KB/s|A004-260618
-  - ❓Other_7|76KB/s|A004-260618
-  - 🇺🇸[openproxylist.com] ss-US-6
+  - 🇺🇸US_84|725KB/s|B007-260618
+  - 🇺🇸[openproxylist.com] ss-US-23
+  - 🇺🇸[openproxylist.com] ss-US-18
+  - 🇺🇸[openproxylist.com] ss-US-4
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
